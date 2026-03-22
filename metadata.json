@@ -1,0 +1,5 @@
+{
+  "name": "THREEEYED (3ID) — MYTH‑TECH DAW SUITE",
+  "description": "A cinematic, myth-tech inspired audio production suite featuring MOTUFLOW, VOXCELIS, CHAOS SYNTH, SACRED SPACES, and MASTERING ORACLE.",
+  "requestFramePermissions": ["microphone"]
+}
